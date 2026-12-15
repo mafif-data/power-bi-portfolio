@@ -27,4 +27,5 @@ Tools: Power BI, DAX, Power Query, Excel
 Files:
 
 -PowerBI_Sales_Portfolio_Dataset.xlsx - Dataset
+
 -PowerBI_Sales_Portfolio.xlsx.pbix - Power BI file
