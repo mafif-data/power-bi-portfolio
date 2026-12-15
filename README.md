@@ -3,7 +3,7 @@ Power BI Portfolio - Sales Dashboard
 Data Analytics student | Focus on Business Analytics, Sales & Supply Chain
 
 1. Sales Dashboard
-[Sales Dashboard](Sales Dashboard.jpg)
+![Sales Dashboard](Sales Dashboard.jpg)
 Problem: Sales performance varies by region, state, product and month. Management struggles to see which region drives sales and which product drives profit.
 
 What I did:
